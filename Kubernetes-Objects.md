@@ -11,3 +11,6 @@ Other addition:
 - StatefulSet
 - DaemonSet
 - Job
+
+# Pod
+A _Pod_ is the basic building block of Kubernetes - the smallest and simplest unit int the Kubernetes object model that you create or deploy. A _Pod_ represents a running process on your cluster
